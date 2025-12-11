@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "214079616490",
+    "project_id": "portal-news-ac1eb",
+    "storage_bucket": "portal-news-ac1eb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:214079616490:android:81f002dd0842eca02b2e93",
+        "android_client_info": {
+          "package_name": "com.example.portal_berita_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAcYzPV5j9V8UaZ-qO5R_TK3z6yF5ByHaY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
